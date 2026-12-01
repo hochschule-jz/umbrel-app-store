@@ -12,7 +12,7 @@ services:
 
   web:
     # Set by release.sh: the pushed image, pinned by digest.
-    image: ghcr.io/hochschule-jz/einkaufsliste:0.1.25@sha256:000e1adc953ebdf0adc7ba8facae132b4ea23d408323a96a1635d93bcdeef689
+    image: ghcr.io/hochschule-jz/einkaufsliste:0.1.26@sha256:12c8e3e1317c12c3ba2feba870428780e4acbd85d3c63a7de730124b2a421bf3
     user: "1000:1000"
     init: true
     restart: on-failure

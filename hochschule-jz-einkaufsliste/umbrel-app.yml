@@ -2,7 +2,7 @@ manifestVersion: 1
 id: hochschule-jz-einkaufsliste
 category: files
 name: Einkaufsliste
-version: "0.1.25"
+version: "0.1.26"
 tagline: Die gemeinsame Einkaufsliste für euren Haushalt
 description: >-
   Eine Einkaufsliste für einen Haushalt: Artikel als Kacheln antippen, im Geschäft abhaken,
@@ -28,7 +28,13 @@ releaseNotes: >-
   Neu in dieser Version:
 
 
-  - „Kurzbefehl laden“ funktioniert jetzt auch am Umbrel: Bisher kam statt der Datei ein Fehler 500 („permission denied“).
+  - Siri schreibt jetzt auf die Liste, die du zuletzt in der App offen hattest. Für eine andere sag sie dazu: „Milch und Eier auf Wochenende“. Den Kurzbefehl musst du nicht neu laden.
+
+  - Die „Standardliste“ steht jetzt unter Einstellungen › Konto: Mit ihr startet ein neues Gerät.
+
+  - Billa Plus hat ein kleines, quadratisches Logo wie Billa.
+
+  - „Kurzbefehl laden“ funktioniert auch am Umbrel: Bisher kam statt der Datei ein Fehler 500 („permission denied“).
 
   - Nach Markt sortiert, steht jeder Markt auf einer Fläche in seiner Farbe, mit dem Logo der Kette (Billa, Billa Plus, Spar, Interspar, Hofer, Lidl, Penny, Bipa) oder seinem Anfangsbuchstaben.
 
