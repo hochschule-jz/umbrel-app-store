@@ -7,7 +7,8 @@ category: Productivity
 version: "2.0.3"
 port: 8742
 description: >-
-  To Do is a self-hosted, single-user task manager with a calm "matcha" theme.
+  To Do is a self-hosted, single-user task manager that looks and works like
+  Microsoft To Do, with light and dark mode, colour schemes and three densities.
 
 
   Organise tasks into lists and groups, flag what's important, plan your day,
