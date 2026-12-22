@@ -4,7 +4,7 @@ A custom [Umbrel](https://umbrel.com) community app store.
 
 ## Apps
 
-- **To Do** (`hochschule-jz-todo`) — a calm, self-hosted, single-user task manager backed by PostgreSQL.
+- **To Do** (`hochschule-jz-todo`) — a calm, self-hosted, single-user task manager backed by PostgreSQL. See [its notes](hochschule-jz-todo/README.md) for https and reminders.
 - **Einkaufsliste** (`hochschule-jz-einkaufsliste`) — the shared shopping list for one household, with its own sign-in. See [its notes](hochschule-jz-einkaufsliste/README.md).
 
 ## Add this store to your Umbrel
