@@ -4,7 +4,7 @@ name: To Do
 tagline: A calm, modern task manager
 icon: https://raw.githubusercontent.com/hochschule-jz/umbrel-app-store/main/hochschule-jz-todo/icon.png
 category: Productivity
-version: "2.0.3"
+version: "2.1.0"
 port: 8742
 description: >-
   To Do is a self-hosted, single-user task manager that looks and works like
@@ -24,29 +24,24 @@ support: https://github.com/hochschule-jz/todo/issues
 gallery:
   - https://raw.githubusercontent.com/hochschule-jz/umbrel-app-store/main/hochschule-jz-todo/icon.png
 releaseNotes: >-
-  2.0.3 tidies up after the first days: the toolbar no longer squeezes its
-  labels together beside the task details, categories open as a sheet on the
-  phone, the task completed last comes first, and empty suggestions say so.
+  Make a backup and copy it off the Umbrel before you update. This version
+  removes old database columns, and only that backup leads back to 2.0.3.
 
 
-  Version 2 is a rebuild that looks and works like Microsoft To Do: like the
-  web app on the desktop and like the iOS app on the phone, with colour
-  schemes and three densities to choose from.
+  • The phone layout now follows the Microsoft To Do app on the iPhone, in
+  light and dark mode.
 
 
-  • Smart lists, groups, steps, reminders, repeats, categories, files and your
-  own background images.
+  • Security updates for the packages the app uses.
 
 
-  • Live sync between devices and offline use.
+  • The columns left over from version 1 are gone. Your tasks, lists, files
+  and settings stay as they are.
 
 
-  • Smoother motion when you complete, open and swipe tasks.
-
-
-  Your v1 data is converted automatically on the first start. Take a backup
-  first (see the release notes on GitHub), because going back to v1 means
-  restoring that backup.
+  Coming from version 1? Start 2.0.3 once first: 2.1.0 does not start on data
+  from version 1 and leaves it unchanged. How to back up and go back is in the
+  release notes on GitHub.
 
 dependencies: []
 path: ""
