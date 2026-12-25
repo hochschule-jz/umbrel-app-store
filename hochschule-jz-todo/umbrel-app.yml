@@ -4,11 +4,11 @@ name: To Do
 tagline: A calm, modern task manager
 icon: https://raw.githubusercontent.com/hochschule-jz/umbrel-app-store/main/hochschule-jz-todo/icon.png
 category: Productivity
-version: "2.2.0"
+version: "2.3.0"
 port: 8742
 description: >-
   To Do is a self-hosted, single-user task manager with a calm look
-  of its own, light and dark mode, colour schemes and three densities.
+  of its own, light or dark like your device.
 
 
   Organise tasks into lists and groups, flag what's important, plan your day,
@@ -24,27 +24,26 @@ support: https://github.com/hochschule-jz/todo/issues
 gallery:
   - https://raw.githubusercontent.com/hochschule-jz/umbrel-app-store/main/hochschule-jz-todo/icon.png
 releaseNotes: >-
-  To Do has a calm look of its own, on the phone and on the computer, and the
-  problems found in a full test of every view are fixed.
+  My Day is now simply today, and a new task starts with what matters most: its
+  title and its date.
 
 
-  • Type a task in one line, now on the computer too: "Zahnarzt morgen 15:00
-  #Privat !" sets the date, reminder, list and importance. Weekdays, repeats
-  and phrases like "in 3 Tagen" are read reliably.
+  • My Day shows what is due today, with overdue tasks in a section above. There
+  is no more adding tasks to it by hand.
 
 
-  • My Day shows overdue tasks first.
+  • New tasks: on the phone, tap one of the next days right below the title. On
+  the computer, "Heute" and "Morgen" are one click away.
 
 
-  • Deleting no longer asks first. You can undo it for five seconds.
+  • One look: only the calm design is left, light or dark like your device. The
+  update deletes background pictures of lists.
 
 
-  • New tasks land in the list you have open, deleted tasks stay deleted after
-  a reload, and repeating tasks always keep a date.
+  • Tidier settings, with the same names on phone and computer.
 
 
-  • Friendly empty lists, readable errors and layouts that fit small phones and
-  narrow windows.
+  • Lists are picked from the menu, no longer by typing "#Privat".
 
 
   Coming from version 1? Start 2.0.3 once first.
