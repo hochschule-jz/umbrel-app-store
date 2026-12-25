@@ -4,11 +4,11 @@ name: To Do
 tagline: A calm, modern task manager
 icon: https://raw.githubusercontent.com/hochschule-jz/umbrel-app-store/main/hochschule-jz-todo/icon.png
 category: Productivity
-version: "2.1.0"
+version: "2.2.0"
 port: 8742
 description: >-
-  To Do is a self-hosted, single-user task manager that looks and works like
-  Microsoft To Do, with light and dark mode, colour schemes and three densities.
+  To Do is a self-hosted, single-user task manager with a calm look
+  of its own, light and dark mode, colour schemes and three densities.
 
 
   Organise tasks into lists and groups, flag what's important, plan your day,
@@ -24,24 +24,30 @@ support: https://github.com/hochschule-jz/todo/issues
 gallery:
   - https://raw.githubusercontent.com/hochschule-jz/umbrel-app-store/main/hochschule-jz-todo/icon.png
 releaseNotes: >-
-  Make a backup and copy it off the Umbrel before you update. This version
-  removes old database columns, and only that backup leads back to 2.0.3.
+  To Do has a calm look of its own, on the phone and on the computer, and the
+  problems found in a full test of every view are fixed.
 
 
-  • The phone layout now follows the Microsoft To Do app on the iPhone, in
-  light and dark mode.
+  • Type a task in one line, now on the computer too: "Zahnarzt morgen 15:00
+  #Privat !" sets the date, reminder, list and importance. Weekdays, repeats
+  and phrases like "in 3 Tagen" are read reliably.
 
 
-  • Security updates for the packages the app uses.
+  • My Day shows overdue tasks first.
 
 
-  • The columns left over from version 1 are gone. Your tasks, lists, files
-  and settings stay as they are.
+  • Deleting no longer asks first. You can undo it for five seconds.
 
 
-  Coming from version 1? Start 2.0.3 once first: 2.1.0 does not start on data
-  from version 1 and leaves it unchanged. How to back up and go back is in the
-  release notes on GitHub.
+  • New tasks land in the list you have open, deleted tasks stay deleted after
+  a reload, and repeating tasks always keep a date.
+
+
+  • Friendly empty lists, readable errors and layouts that fit small phones and
+  narrow windows.
+
+
+  Coming from version 1? Start 2.0.3 once first.
 
 dependencies: []
 path: ""
