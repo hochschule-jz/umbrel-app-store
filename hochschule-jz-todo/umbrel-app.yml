@@ -4,7 +4,7 @@ name: To Do
 tagline: A calm, modern task manager
 icon: https://raw.githubusercontent.com/hochschule-jz/umbrel-app-store/main/hochschule-jz-todo/icon.png
 category: Productivity
-version: "2.3.0"
+version: "2.4.0"
 port: 8742
 description: >-
   To Do is a self-hosted, single-user task manager with a calm look
@@ -24,26 +24,32 @@ support: https://github.com/hochschule-jz/todo/issues
 gallery:
   - https://raw.githubusercontent.com/hochschule-jz/umbrel-app-store/main/hochschule-jz-todo/icon.png
 releaseNotes: >-
-  My Day is now simply today, and a new task starts with what matters most: its
-  title and its date.
+  New views for phone and computer, a reminder in the morning, and your tasks in
+  your iCloud calendar.
 
 
-  • My Day shows what is due today, with overdue tasks in a section above. There
-  is no more adding tasks to it by hand.
+  • Today: tasks with a time come first. What is overdue waits in one card, and
+  "Aufräumen" goes through it one task at a time.
 
 
-  • New tasks: on the phone, tap one of the next days right below the title. On
-  the computer, "Heute" and "Morgen" are one click away.
+  • Picking a day: the next days are one tap away everywhere, and "Mehr" opens
+  the month.
 
 
-  • One look: only the calm design is left, light or dark like your device. The
-  update deletes background pictures of lists.
+  • Planned: seven days side by side or the whole month. On the computer, drag a
+  task to another day.
 
 
-  • Tidier settings, with the same names on phone and computer.
+  • Rückblick shows what you finished on which day. It takes the place of the
+  completed tasks; the list "Alle" is gone.
 
 
-  • Lists are picked from the menu, no longer by typing "#Privat".
+  • Morning reminder: at 08:00, one notification names today's tasks without a
+  time. Change it or turn it off in the settings.
+
+
+  • iCloud calendar: tasks with a date appear in your own calendar once you
+  connect it in the settings.
 
 
   Coming from version 1? Start 2.0.3 once first.
