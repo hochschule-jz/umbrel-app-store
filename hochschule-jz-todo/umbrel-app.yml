@@ -4,7 +4,7 @@ name: To Do
 tagline: A calm, modern task manager
 icon: https://raw.githubusercontent.com/hochschule-jz/umbrel-app-store/main/hochschule-jz-todo/icon.png
 category: Productivity
-version: "2.4.0"
+version: "2.5.0"
 port: 8742
 description: >-
   To Do is a self-hosted, single-user task manager with a calm look
@@ -24,32 +24,26 @@ support: https://github.com/hochschule-jz/todo/issues
 gallery:
   - https://raw.githubusercontent.com/hochschule-jz/umbrel-app-store/main/hochschule-jz-todo/icon.png
 releaseNotes: >-
-  New views for phone and computer, a reminder in the morning, and your tasks in
-  your iCloud calendar.
+  Delete lists with a swipe, shorter texts, and finished tasks leave your iCloud
+  calendar.
 
 
-  • Today: tasks with a time come first. What is overdue waits in one card, and
-  "Aufräumen" goes through it one task at a time.
+  • Lists on the phone: swipe a list or group to the left for "Mehr" and
+  "Löschen", as in Mail. All the way deletes it at once, with a way to undo.
 
 
-  • Picking a day: the next days are one tap away everywhere, and "Mehr" opens
-  the month.
+  • New group on the phone: switch between "Liste" and "Gruppe" while naming it.
 
 
-  • Planned: seven days side by side or the whole month. On the computer, drag a
-  task to another day.
+  • The way back on the phone stays at the top, however far you scroll.
 
 
-  • Rückblick shows what you finished on which day. It takes the place of the
-  completed tasks; the list "Alle" is gone.
+  • iCloud calendar: the entry of a finished task is deleted. Old entries with a
+  check mark go with the first sync.
 
 
-  • Morning reminder: at 08:00, one notification names today's tasks without a
-  time. Change it or turn it off in the settings.
-
-
-  • iCloud calendar: tasks with a date appear in your own calendar once you
-  connect it in the settings.
+  • Shorter texts: "Hinzufügen" instead of "Für morgen hinzufügen", "Gruppe
+  löschen" instead of "Gruppierung aufheben". The lists of a deleted group stay.
 
 
   Coming from version 1? Start 2.0.3 once first.
